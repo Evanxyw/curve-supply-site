@@ -1,18 +1,22 @@
-# 弯道供应所｜静态店铺
+# CURVE SUPPLY — Static storefront
 
-这是一个可直接部署的单页汽车配件店铺，入口文件是 `index.html`。页面不需要安装依赖或构建步骤。
+A single-page automotive parts storefront. The site entry point is `index.html`; no build step or package install is required.
 
-## 本地预览
+## Live site
 
-直接用浏览器打开 `index.html` 即可。商品筛选、搜索、排序、收藏、购物车和询价单复制均在浏览器端运行，购物车数据保存在当前浏览器。
+https://evanxyw.github.io/curve-supply-site/
 
-## 发布到互联网
+## Local preview
 
-将整个 `outputs` 文件夹作为静态站点发布到支持静态 HTML 的托管服务，例如 Netlify、Vercel 或 GitHub Pages。发布后的平台会给出可直接访问的网址；绑定自有域名可在托管平台的域名设置中完成。
+Open `index.html` in a browser. Product filters, search, sorting, favorites, the shopping bag and fitment-request copy all run in the browser. The bag is stored in local browser storage.
 
-## 上线前需要补充
+## GitHub Pages
 
-- 目前的“复制询价清单”只在买家浏览器里生成文本；没有收集订单的服务器、商家通知或在线支付。
-- 替换页脚的演示邮箱 `hello@curvesupply.example`，并补充真实客服电话、退换货政策与隐私说明。
-- 商品价格、适配车型和库存目前是示例数据；正式销售前请替换成真实商品信息，并为结算接入订单与支付服务。
-- 字体会从 Google Fonts 加载；没有网络时会回退到系统字体。
+This repository publishes from the `main` branch at the repository root. Push changes to `main` to update the public site.
+
+## Before taking real orders
+
+- Product names, USD prices, fitment notes, ratings and availability are demo content. Replace them with verified catalog data.
+- “Copy fitment request” creates text in the customer's browser. There is no order server, store notification or payment processor connected.
+- Add a real support address, phone number, shipping terms, return policy and privacy notice before launch.
+- The typeface loads from Google Fonts and falls back to system fonts when offline.
